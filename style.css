@@ -53,7 +53,7 @@ iframe {
 /* --- LISTAS Y SERVICIOS --- */
 ul {
     padding-left: 20px;
-    list-style-image: url('lista prueba.png'); /* Asegúrate de que el nombre del archivo sea exacto en GitHub */
+    list-style-type: disc; /* Cambiado para usar un punto normal en lugar de la imagen de la tachita */
 }
 
 ul.horario, .Valores {
