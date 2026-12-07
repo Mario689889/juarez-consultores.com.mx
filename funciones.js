@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // ENVIAR CON EMAILJS
       // REEMPLAZA 'TU_SERVICE_ID' y 'TU_TEMPLATE_ID' con los valores de tu panel de EmailJS
-      emailjs.sendForm('TU_SERVICE_ID', 'TU_TEMPLATE_ID', this)
+      emailjs.sendForm('service_kck7rkl', 'TU_TEMPLATE_ID', this)
         .then(() => {
             botonSubmit.textContent = "¡Datos enviados con éxito!";
             formulario.reset(); // Limpia los campos del formulario
